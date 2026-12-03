@@ -43,3 +43,9 @@ Thumbs.db
 
 # Generated files
 .env.local.example
+
+# local secrets
+.env*
+!.env.example
+__pycache__/
+.claude/settings.local.json
